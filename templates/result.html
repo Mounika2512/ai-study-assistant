@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Analysis Result</h1>
+
+    <!-- SUMMARY -->
+    <div class="box">
+        <h2>Summary</h2>
+        <p>{{ summary }}</p>
+    </div>
+
+    <!-- KEYWORDS -->
+    <div class="box">
+        <h2>Keywords</h2>
+        <ul>
+            {% for word in keywords %}
+            <li>{{ word }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <!-- QUESTIONS -->
+    <div class="box">
+        <h2>Questions</h2>
+        <ul>
+            {% for q in questions %}
+            <li>{{ q }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <!-- KEYWORD COUNT -->
+    <h3 style="text-align:center;">Total Keywords: {{ keywords|length }}</h3>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+        <a href="/">
+            <button>Go Back</button>
+        </a>
+
+        <a href="/download">
+            <button>Download Summary</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

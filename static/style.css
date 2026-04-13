@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    margin: 0;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    color: #5b5bb0;
+    margin-top: 40px;
+}
+
+/* TEXTAREA */
+textarea {
+    width: 60%;
+    height: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-size: 16px;
+}
+
+/* CENTER FORM */
+form {
+    text-align: center;
+}
+
+/* BUTTON */
+button {
+    margin: 10px;
+    padding: 12px 25px;
+    background: #5b5bb0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4444aa;
+}
+
+/* RESULT BOX */
+.box {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* SECTION TITLES */
+h2 {
+    color: #5b5bb0;
+}
+/* CENTER CONTAINER */
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+/* CENTER BUTTONS */
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+button:hover {
+    background: #4444aa;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
